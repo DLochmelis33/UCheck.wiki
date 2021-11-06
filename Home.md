@@ -1,6 +1,6 @@
 # Welcome to the UCheck wiki!
 
-![UCheck logo](https://github.com/DLochmelis33/UCheck/wiki/images/ucheck_final_smaller.png)
+![UCheck logo](https://github.com/DLochmelis33/UCheck/wiki/images/ucheck_final_small.png)
 
 ## About the project
 
